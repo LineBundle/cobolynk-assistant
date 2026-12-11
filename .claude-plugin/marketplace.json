@@ -1,0 +1,12 @@
+{
+  "name": "cobolynk",
+  "description": "Cobolynk's plugin for running a shop from Claude.",
+  "owner": { "name": "Cobolynk", "url": "https://cobolynk.com" },
+  "plugins": [
+    {
+      "name": "cobolynk",
+      "source": "./",
+      "description": "Today's orders, stock, deliveries and earnings, from your Cobolynk shop."
+    }
+  ]
+}

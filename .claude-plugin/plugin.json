@@ -1,0 +1,25 @@
+{
+  "name": "cobolynk",
+  "displayName": "Cobolynk",
+  "version": "1.0.0",
+  "description": "Ask Claude about your Cobolynk shop: today's orders, stock, deliveries and earnings.",
+  "author": {
+    "name": "Cobolynk",
+    "url": "https://cobolynk.com"
+  },
+  "homepage": "https://cobolynk.com/help/",
+  "repository": "https://github.com/LineBundle/cobolynk-assistant",
+  "license": "Apache-2.0",
+  "keywords": [
+    "shop",
+    "orders",
+    "ecommerce",
+    "ghana"
+  ],
+  "mcpServers": {
+    "cobolynk": {
+      "type": "http",
+      "url": "https://mcp.cobolynk.com/mcp"
+    }
+  }
+}

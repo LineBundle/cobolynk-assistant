@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.cobolynk/shop",
+  "title": "Cobolynk",
+  "description": "Ask about your Cobolynk shop: orders, products, deliveries and earnings.",
+  "version": "1.0.0",
+  "websiteUrl": "https://cobolynk.com/help/",
+  "repository": { "url": "https://github.com/LineBundle/cobolynk-assistant", "source": "github" },
+  "remotes": [{ "type": "streamable-http", "url": "https://mcp.cobolynk.com/mcp" }]
+}

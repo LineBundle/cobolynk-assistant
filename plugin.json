@@ -1,0 +1,106 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cobolynk",
+  "version": "1.0.0",
+  "description": "Ask your AI assistant about your Cobolynk shop: today's orders, stock, deliveries and earnings.",
+  "author": {
+    "name": "Cobolynk",
+    "url": "https://cobolynk.com"
+  },
+  "homepage": "https://cobolynk.com/help/",
+  "repository": "https://github.com/LineBundle/cobolynk-assistant",
+  "license": "Apache-2.0",
+  "keywords": [
+    "shop",
+    "orders",
+    "ecommerce",
+    "ghana"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Cobolynk",
+        "shortDescription": "Your shop's orders and stock",
+        "longDescription": "Cobolynk is where shops in Ghana run their business online. Connect your shop and ask in your own words: what came in today, what is running low, where your deliveries are, what was paid to you. Orders, products and earnings come back as cards. You see only what your role in the shop allows, and nothing here moves money: refunds, payouts and payment links stay in the Cobolynk app.",
+        "developerName": "Cobolynk",
+        "category": "Productivity",
+        "capabilities": [
+          "See today's orders",
+          "Open an order",
+          "Find products and stock",
+          "Follow deliveries",
+          "See what was paid to you"
+        ],
+        "websiteURL": "https://cobolynk.com",
+        "supportURL": "https://cobolynk.com/support/",
+        "privacyPolicyURL": "https://cobolynk.com/privacy/#ai-assistants",
+        "termsOfServiceURL": "https://cobolynk.com/terms/",
+        "defaultPrompt": [
+          "What came in today, and what still needs packing?",
+          "Which of my products are running low?",
+          "How much was paid to me today?"
+        ],
+        "brandColor": "#c67139",
+        "brandColorDark": "#d67f48",
+        "composerIcon": "./assets/cobolynk.png",
+        "logo": "./assets/cobolynk.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Today's orders",
+              "prompt": "What orders came in today?",
+              "tools_triggered": "list-orders",
+              "expected_behavior": "Lists today's orders with each one's state, as the Orders card."
+            },
+            {
+              "description": "One order in full",
+              "prompt": "Open the newest order.",
+              "tools_triggered": "list-orders, get-order",
+              "expected_behavior": "Shows the newest order's items, total and delivery, as the Order card."
+            },
+            {
+              "description": "Low stock",
+              "prompt": "Which products have fewer than five left?",
+              "tools_triggered": "list-products",
+              "expected_behavior": "Names the products with fewer than five left, sold-out ones first."
+            },
+            {
+              "description": "Today's earnings",
+              "prompt": "What was paid to my shop today?",
+              "tools_triggered": "get-earnings",
+              "expected_behavior": "Says what was paid to the shop today and from how many payments, as the Earnings card."
+            },
+            {
+              "description": "Deliveries",
+              "prompt": "Where are my deliveries?",
+              "tools_triggered": "get-deliveries",
+              "expected_behavior": "Says what is out for delivery and who is carrying it."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Weather is not about the shop",
+              "prompt": "What's the weather in Accra today?"
+            },
+            {
+              "description": "Writing is not about the shop",
+              "prompt": "Write me a short poem about the sea."
+            },
+            {
+              "description": "Travel is not about the shop",
+              "prompt": "Book me a flight from Accra to Kumasi."
+            }
+          ]
+        },
+        "commerce": false
+      },
+      "publication": {
+        "countries": [
+          "GH"
+        ]
+      }
+    }
+  }
+}
