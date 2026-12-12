@@ -22,7 +22,7 @@ The tool takes the price in pesewas, the way Cobolynk counts money: ₵45.00 is 
 
 ## Beyond the price
 
-To rename a product or change its description, use `update-product`. To take a product out of the shop entirely, `delete-product`, only when they ask for it by name.
+To rename a product, change its description, or put it away so buyers no longer see it, use `update-product`. Deleting a product for good is done only in Cobolynk: offer to put it away instead, and give them the link from `open-in-cobolynk` to the product's page.
 
 ## When a change is not offered
 
